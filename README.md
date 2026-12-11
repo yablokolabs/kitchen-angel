@@ -1,3 +1,5 @@
+<p align="center"><img src="brand/logo-512.png" width="128" alt="Kitchen Angel logo"></p>
+
 # Kitchen Angel
 
 A mixed-reality cooking guide for people who think they can't cook.
@@ -20,6 +22,8 @@ Early. This repository holds the platform-independent core today; the headset ap
 
 ## Layout
 
+- `brand/` — logo (SVG and PNG) and Android launcher icons.
+- `docs/` — how the project is built with an AI coding agent, with the prompt log.
 - `core/` — plain Kotlin, no Android dependency. Recipe model, parser and validator, cooking session, built-in recipes.
 
 ## Build and test
