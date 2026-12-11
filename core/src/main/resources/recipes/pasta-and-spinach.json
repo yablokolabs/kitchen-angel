@@ -1,0 +1,19 @@
+{
+  "title": "Cherry tomato spaghetti with garlic spinach",
+  "dishes": ["Cherry tomato spaghetti", "Garlic spinach"],
+  "steps": [
+    {"id": "p1", "dish": "Cherry tomato spaghetti", "action": "pour", "place": "sink", "text": "Fill the big pot with cold water, about two thirds full.", "quantity": "2 L water"},
+    {"id": "p2", "dish": "Cherry tomato spaghetti", "action": "boil", "place": "burner-1", "text": "Put the pot on burner 1 at high heat, lid on. Wait for big rolling bubbles.", "timerSeconds": 480, "after": ["p1"]},
+    {"id": "p3", "dish": "Cherry tomato spaghetti", "action": "pour", "place": "burner-1", "text": "Lid off. Add the salt, then the spaghetti. Push it under the water as it softens.", "quantity": "200 g spaghetti, 1 tbsp salt", "after": ["p2"]},
+    {"id": "p4", "dish": "Cherry tomato spaghetti", "action": "stir", "place": "burner-1", "text": "Cook the spaghetti. Stir once every couple of minutes so it does not stick.", "timerSeconds": 600, "after": ["p3"]},
+    {"id": "c1", "dish": "Cherry tomato spaghetti", "action": "cut", "place": "counter", "text": "Cut each cherry tomato in half, top to bottom.", "quantity": "200 g cherry tomatoes"},
+    {"id": "s1", "dish": "Garlic spinach", "action": "cut", "place": "counter", "text": "Peel the garlic and slice it thin as a coin.", "quantity": "3 cloves garlic"},
+    {"id": "s2", "dish": "Garlic spinach", "action": "pour", "place": "burner-2", "text": "Pan on burner 2 at medium heat. Add the oil and let it warm until it shimmers.", "quantity": "1 tbsp olive oil", "timerSeconds": 60, "after": ["s1"]},
+    {"id": "s3", "dish": "Garlic spinach", "action": "fry", "place": "burner-2", "text": "Add the garlic. Stir until it is pale gold, not brown.", "timerSeconds": 45, "after": ["s2"]},
+    {"id": "s4", "dish": "Garlic spinach", "action": "stir", "place": "burner-2", "text": "Add the spinach a handful at a time. Turn it over until it all wilts.", "quantity": "150 g spinach", "timerSeconds": 120, "after": ["s3"]},
+    {"id": "s5", "dish": "Garlic spinach", "action": "season", "place": "burner-2", "text": "Heat off. Add a pinch of salt and a squeeze of lemon.", "quantity": "1 pinch salt, 1/4 lemon", "after": ["s4"]},
+    {"id": "p5", "dish": "Cherry tomato spaghetti", "action": "drain", "place": "sink", "text": "Carry the pot to the sink with oven gloves. Pour it through the colander.", "after": ["p4"]},
+    {"id": "p6", "dish": "Cherry tomato spaghetti", "action": "stir", "place": "counter", "text": "Back in the pot: toss the spaghetti with the tomatoes and the oil.", "quantity": "2 tbsp olive oil", "after": ["p5", "c1"]},
+    {"id": "p7", "dish": "Cherry tomato spaghetti", "action": "plate", "place": "counter", "text": "Twist the spaghetti onto two plates and add the spinach beside it.", "after": ["p6", "s5"]}
+  ]
+}
